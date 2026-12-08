@@ -2,6 +2,7 @@
 
 An open-source, Airtable-style database that runs on your own Cloudflare account. One base is one SQLite-backed Durable Object. Pay Cloudflare $5/month for the whole team instead of $20 or more per seat.
 
+
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/rowflare/rowflare)
 
 [Rowflare Cloud](https://app.rowflare.com) · [Website](https://rowflare.com) · [Docs](docs/) · [REST API](docs/api.md) · [MCP](docs/mcp.md)
