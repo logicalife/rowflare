@@ -18,7 +18,7 @@
   "r2_buckets": [{ "binding": "FILES", "bucket_name": "rowflare-files" }],
   "triggers": { "crons": ["17 * * * *"] },
   // MODE: "selfhost" (first user owns the instance, invite-only after that) or "cloud" (open signup + billing).
-  "vars": { "MODE": "selfhost", "ALLOW_SIGNUP": "false" },
+  "vars": { "MODE": "selfhost", "ALLOW_SIGNUP": "false", "APP_URL": "https://rowflare.maniyanishant.workers.dev" },
   // Durable Objects need the Workers Paid plan; long batch jobs use up to 5 minutes of CPU.
   "observability": { "enabled": true }
 }
